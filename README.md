@@ -26,4 +26,4 @@ python scripts/evaluation/base_model_inference.py \
 --timestep_spacing uniform_trailing \
 --guidance_rescale 0.7
 
-排错日志：完整运行记录保存在 `wma_experiment.ipynb`
+排错日志：完整运行记录保存在 `Untitled3.ipynb`
